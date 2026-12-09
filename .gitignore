@@ -1,0 +1,164 @@
+# PYTHON CORE
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+site/
+.eggs/
+*.egg
+*.egg-info/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+MANIFEST
+
+# VIRTUAL ENVIRONMENTS
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+.python-version
+
+# ENVIRONMENT VARIABLES & SECRETS
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+secrets/
+credentials.json
+service-account*.json
+
+# IDEs & EDITORS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject/
+.ropeproject/
+
+# JUPYTER NOTEBOOKS
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+jupyter_runtime/
+.ipython/
+profile_default/
+
+# MACHINE LEARNING / AI
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.keras
+*.onnx
+*.pb
+*.safetensors
+*.gguf
+*.bin
+
+# Model directories
+models/
+checkpoints/
+weights/
+saved_models/
+trained_models/
+
+# Hugging Face
+.cache/huggingface/
+huggingface/
+transformers_cache/
+
+# TensorFlow
+logs/
+*.tfevents.*
+
+# PyTorch
+lightning_logs/
+wandb/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# DATA SCIENCE / DATASETS
+data/
+datasets/
+raw_data/
+processed_data/
+external_data/
+
+# Large data files
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.mat
+
+# DEEP LEARNING / GPU
+*.engine
+*.plan
+*.trt
+*.pt2
+
+# LOGS & TEMPORARY FILES
+*.log
+logs/
+tmp/
+temp/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# TESTING & COVERAGE
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+pytestdebug.log
+.tox/
+.nox/
+
+# DJANGO
+staticfiles/
+media/
+db.sqlite3
+db.sqlite3-journal
+
+# FASTAPI / FLASK
+instance/
+.webassets-cache/
+
+# PACKAGE MANAGERS
+poetry.lock.backup
+.pdm-python
+.pdm-build/
+__pypackages__/
+
+# OS GENERATED FILES
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# DOCUMENTATION / BUILD
+docs/_build/
